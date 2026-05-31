@@ -1,0 +1,251 @@
+Name,GPA,Skills,Projects,Preferred Domain,Certifications,Internships Completed,Hackathon Participation,Github Profile Score (/10),Selected
+Harsh,7.22,"R, Statistics",IoT Home Automation,Backend,Git/GitHub,2,Yes,4.8,Yes
+Ankit,6.81,"Java, OOP",Health Data Analysis,Mobile Dev,Udemy Web Dev,1,No,7.4,Yes
+Pranav,8.59,"C++, DSA",Sales Dashboard,Mobile Dev,NPTEL AI,1,Yes,9.7,Yes
+Tara,8.69,"C, Embedded",Credit Scoring,Data Science,Google Data Cert,1,No,6.3,Yes
+Kritika,6.45,"C++, DSA",Sales Dashboard,Mobile Dev,NPTEL AI,1,No,9.6,Yes
+Nikhil,9.06,"Swift, iOS Dev",Health Data Analysis,AI/ML,AI for Everyone,0,Yes,5.6,No
+Arjun,7.16,"C++, DSA",IoT Home Automation,Frontend,Kaggle Competitions,0,Yes,9.3,No
+Deepak,8.94,"C++, DSA",Health Data Analysis,Backend,Kaggle Competitions,2,Yes,9.3,No
+Ritu,7.68,"HTML, CSS, JS",Chatbot,Cybersecurity,Udemy Web Dev,0,Yes,9.4,Yes
+Rajan,9.04,"Python, ML",Loan Prediction,Backend,Coursera ML,1,No,9.8,Yes
+Shreya,6.71,"R, Statistics",IoT Home Automation,Frontend,AWS Cloud Basics,1,Yes,7.5,Yes
+Vikram,6.27,"Java, OOP",Health Data Analysis,Cybersecurity,Linux Essentials,0,Yes,9.1,Yes
+Payal,6.97,"C++, DSA",Portfolio Website,Data Analysis,Kaggle Competitions,1,No,7.0,Yes
+Ajay,6.02,"HTML, CSS, JS",Portfolio Website,Mobile Dev,DSA Specialization,2,No,8.5,No
+Ansh,8.11,"C, Embedded",Chatbot,Frontend,Linux Essentials,2,Yes,8.6,Yes
+Ravi,9.07,"Swift, iOS Dev",Portfolio Website,Frontend,Google Data Cert,0,Yes,4.3,No
+Ramesh,7.52,"Python, NLP",Credit Scoring,DevOps,Google Data Cert,0,Yes,9.6,No
+Sonali,6.71,"Python, NLP",Sales Dashboard,Data Science,Linux Essentials,0,No,8.1,Yes
+Dev,8.42,"JavaScript, React",Loan Prediction,DevOps,Linux Essentials,2,No,6.2,Yes
+Meena,7.46,"JavaScript, React",Sales Dashboard,Frontend,Kaggle Competitions,0,No,5.5,Yes
+Kavya,9.5,"Python, ML",Loan Prediction,Frontend,Kaggle Competitions,0,Yes,7.1,Yes
+Vidya,7.42,"Python, ML",Health Data Analysis,Web Dev,Git/GitHub,1,Yes,8.5,Yes
+Gaurav,8.25,"C, Embedded",Credit Scoring,Frontend,Coursera ML,2,Yes,5.6,Yes
+Pooja,6.21,"JavaScript, React",Health Data Analysis,DevOps,DSA Specialization,2,Yes,4.9,Yes
+Aman,8.03,"Swift, iOS Dev",Health Data Analysis,AI/ML,AWS Cloud Basics,1,Yes,4.5,Yes
+Karan,8.29,"R, Statistics",Sales Dashboard,Data Analysis,DSA Specialization,1,Yes,9.4,No
+Rohit,7.93,"R, Statistics",Library System,Mobile Dev,Linux Essentials,0,No,5.1,No
+Mihir,6.35,"Python, NLP",E-commerce Site,Web Dev,AWS Cloud Basics,0,No,4.7,Yes
+Rhea,8.58,"Python, ML",E-commerce Site,AI/ML,Udemy Web Dev,0,Yes,4.8,Yes
+Lavanya,8.36,"Python, NLP",Portfolio Website,Mobile Dev,Udemy Web Dev,2,Yes,5.2,No
+Tanya,9.33,"Python, NLP",Loan Prediction,Embedded Systems,AI for Everyone,2,No,7.9,Yes
+Bhavana,9.47,"C++, DSA",E-commerce Site,Embedded Systems,Git/GitHub,0,Yes,8.0,No
+Neha,8.85,"Java, OOP",Library System,DevOps,DSA Specialization,1,No,6.5,Yes
+Isha,7.23,"C, Embedded",E-commerce Site,Web Dev,AWS Cloud Basics,2,Yes,9.5,Yes
+Sameer,8.13,"Java, OOP",IoT Home Automation,Backend,Git/GitHub,1,Yes,8.3,Yes
+Prachi,8.12,"JavaScript, React",Loan Prediction,Backend,AI for Everyone,0,No,6.6,Yes
+Nitin,6.15,"Python, ML",Credit Scoring,DevOps,Git/GitHub,0,No,9.5,No
+Tanvi,6.79,"Python, SQL, Tableau",Chatbot,Data Analysis,Google Data Cert,1,Yes,4.1,Yes
+Manav,6.28,"Swift, iOS Dev",IoT Home Automation,Data Analysis,Kaggle Competitions,0,No,5.1,Yes
+Ira,9.15,"C++, DSA",Chatbot,Embedded Systems,NPTEL AI,0,No,9.0,No
+Aditi,8.48,"Python, SQL, Tableau",Personal Blog,Data Analysis,Git/GitHub,2,Yes,9.7,Yes
+Siddharth,7.05,"Python, ML",Credit Scoring,Embedded Systems,Linux Essentials,0,No,4.8,Yes
+Diya,8.89,"Python, NLP",Credit Scoring,Web Dev,Linux Essentials,0,No,8.7,Yes
+Aarav,7.39,"Python, ML",IoT Home Automation,Frontend,Coursera ML,2,Yes,4.2,Yes
+Nisha,6.17,"HTML, CSS, JS",Loan Prediction,Embedded Systems,Google Data Cert,1,Yes,9.7,No
+Simran,7.59,"HTML, CSS, JS",Loan Prediction,Cybersecurity,NPTEL AI,0,No,9.2,No
+Rahul,6.6,"C++, DSA",IoT Home Automation,Mobile Dev,NPTEL AI,1,Yes,6.5,Yes
+Yash,7.2,"Python, ML",IoT Home Automation,Web Dev,AI for Everyone,1,Yes,7.7,No
+Sneha,7.43,"Python, SQL, Tableau",IoT Home Automation,DevOps,Linux Essentials,0,No,9.7,No
+Divya,9.06,"JavaScript, React",Sales Dashboard,AI/ML,Linux Essentials,0,Yes,6.3,Yes
+Sneha,7.862107048346782,"Python, SQL, Tableau",IoT Home Automation,DevOps,Linux Essentials,1,No,10.0,Yes
+Aditi,8.332093348155391,"Python, SQL, Tableau",Personal Blog,Data Analysis,Git/GitHub,1,Yes,10.0,Yes
+Tara,7.9179931813330535,"C, Embedded",Credit Scoring,Data Science,Google Data Cert,1,No,5.209978996677332,No
+Tanya,9.996962504407952,"Python, NLP",Loan Prediction,Embedded Systems,AI for Everyone,2,No,7.290098384239232,Yes
+Ira,8.816277672720705,"C++, DSA",Chatbot,Embedded Systems,NPTEL AI,1,Yes,9.270940303004492,Yes
+Manav,6.384976589507793,"Swift, iOS Dev",IoT Home Automation,Data Analysis,Kaggle Competitions,0,Yes,4.979364471407822,No
+Dev,8.703612297941113,"JavaScript, React",Loan Prediction,DevOps,Linux Essentials,3,Yes,5.3371190449725425,No
+Sameer,8.623300193617684,"Java, OOP",IoT Home Automation,Backend,Git/GitHub,0,No,7.541990244423311,Yes
+Ansh,8.235908920606885,"C, Embedded",Chatbot,Frontend,Linux Essentials,3,Yes,8.220875660066858,No
+Sneha,7.071831024517392,"Python, SQL, Tableau",IoT Home Automation,DevOps,Linux Essentials,0,No,9.775271976115567,Yes
+Tanvi,6.963334129057971,"Python, SQL, Tableau",Chatbot,Data Analysis,Google Data Cert,2,No,5.979013208404096,Yes
+Isha,6.569803320751047,"C, Embedded",E-commerce Site,Web Dev,AWS Cloud Basics,1,No,10.0,Yes
+Dev,8.3385129432202,"JavaScript, React",Loan Prediction,DevOps,Linux Essentials,2,Yes,6.62087808332004,Yes
+Vidya,7.466200521782956,"Python, ML",Health Data Analysis,Web Dev,Git/GitHub,1,Yes,8.93186382497195,Yes
+Aarav,7.877258415871671,"Python, ML",IoT Home Automation,Frontend,Coursera ML,3,No,5.259979464251278,No
+Ritu,7.195951587189091,"HTML, CSS, JS",Chatbot,Cybersecurity,Udemy Web Dev,0,Yes,10.0,No
+Simran,7.660985957373767,"HTML, CSS, JS",Loan Prediction,Cybersecurity,NPTEL AI,1,Yes,8.67130448991811,No
+Bhavana,9.25613137155384,"C++, DSA",E-commerce Site,Embedded Systems,Git/GitHub,1,Yes,9.424575636159734,Yes
+Manav,5.828739827925203,"Swift, iOS Dev",IoT Home Automation,Data Analysis,Kaggle Competitions,0,Yes,3.932640868585404,No
+Aarav,7.2099626068510485,"Python, ML",IoT Home Automation,Frontend,Coursera ML,1,No,3.1914274949181705,Yes
+Deepak,9.474704762481501,"C++, DSA",Health Data Analysis,Backend,Kaggle Competitions,1,No,7.029365032647977,Yes
+Vikram,7.053581187686285,"Java, OOP",Health Data Analysis,Cybersecurity,Linux Essentials,0,Yes,9.049820010044096,Yes
+Kritika,6.029191917629472,"C++, DSA",Sales Dashboard,Mobile Dev,NPTEL AI,2,No,9.968612547757818,Yes
+Yash,7.453575572548068,"Python, ML",IoT Home Automation,Web Dev,AI for Everyone,2,No,5.92344577280045,No
+Diya,8.812942797426885,"Python, NLP",Credit Scoring,Web Dev,Linux Essentials,0,Yes,7.964699016144331,Yes
+Rhea,8.60904018930426,"Python, ML",E-commerce Site,AI/ML,Udemy Web Dev,0,No,5.271230532508901,No
+Harsh,7.496472125917575,"R, Statistics",IoT Home Automation,Backend,Git/GitHub,3,Yes,3.552228419380665,No
+Tara,9.095199407942115,"C, Embedded",Credit Scoring,Data Science,Google Data Cert,0,No,5.934667049159245,Yes
+Diya,8.576968511645973,"Python, NLP",Credit Scoring,Web Dev,Linux Essentials,0,No,8.401487842315811,Yes
+Kritika,6.21539236840942,"C++, DSA",Sales Dashboard,Mobile Dev,NPTEL AI,2,No,7.567221054552915,Yes
+Ansh,8.739454827411718,"C, Embedded",Chatbot,Frontend,Linux Essentials,3,No,7.776425473063541,No
+Kritika,6.136406136242788,"C++, DSA",Sales Dashboard,Mobile Dev,NPTEL AI,1,Yes,9.788954697789379,Yes
+Nitin,5.569086395241699,"Python, ML",Credit Scoring,DevOps,Git/GitHub,0,Yes,8.813789502615627,Yes
+Kritika,6.962165011541749,"C++, DSA",Sales Dashboard,Mobile Dev,NPTEL AI,2,No,9.462196426024779,Yes
+Kritika,6.590005754007515,"C++, DSA",Sales Dashboard,Mobile Dev,NPTEL AI,0,Yes,10.0,No
+Harsh,7.423608847066553,"R, Statistics",IoT Home Automation,Backend,Git/GitHub,3,Yes,5.778807236699646,Yes
+Rohit,8.226939559544908,"R, Statistics",Library System,Mobile Dev,Linux Essentials,0,Yes,5.1995461528798375,Yes
+Sneha,7.357319317633281,"Python, SQL, Tableau",IoT Home Automation,DevOps,Linux Essentials,0,No,10.0,Yes
+Deepak,8.73383356346988,"C++, DSA",Health Data Analysis,Backend,Kaggle Competitions,2,No,10.0,Yes
+Sameer,7.943814440644072,"Java, OOP",IoT Home Automation,Backend,Git/GitHub,2,Yes,8.137551203753176,No
+Tanya,9.595137601051281,"Python, NLP",Loan Prediction,Embedded Systems,AI for Everyone,3,Yes,8.675964047230618,No
+Aman,7.736105070327339,"Swift, iOS Dev",Health Data Analysis,AI/ML,AWS Cloud Basics,2,No,3.630129250940906,No
+Vikram,6.187731075434142,"Java, OOP",Health Data Analysis,Cybersecurity,Linux Essentials,0,Yes,8.097376517800448,Yes
+Bhavana,9.533322847262317,"C++, DSA",E-commerce Site,Embedded Systems,Git/GitHub,0,Yes,8.519657733283742,No
+Mihir,6.369889170184807,"Python, NLP",E-commerce Site,Web Dev,AWS Cloud Basics,1,Yes,4.686846639963976,No
+Rahul,7.258569341021019,"C++, DSA",IoT Home Automation,Mobile Dev,NPTEL AI,2,No,6.798505333451091,No
+Deepak,8.619193651888924,"C++, DSA",Health Data Analysis,Backend,Kaggle Competitions,3,No,9.43214703165623,No
+Sameer,7.9928608436803605,"Java, OOP",IoT Home Automation,Backend,Git/GitHub,0,No,6.7769354814135925,Yes
+Isha,7.090447866564766,"C, Embedded",E-commerce Site,Web Dev,AWS Cloud Basics,3,Yes,10.0,Yes
+Pooja,6.479415648151143,"JavaScript, React",Health Data Analysis,DevOps,DSA Specialization,3,No,3.0918766559251596,Yes
+Rahul,5.854831821552834,"C++, DSA",IoT Home Automation,Mobile Dev,NPTEL AI,1,Yes,5.815378280590057,Yes
+Aarav,7.359920000439297,"Python, ML",IoT Home Automation,Frontend,Coursera ML,2,No,4.02557185296179,No
+Manav,6.205336774647082,"Swift, iOS Dev",IoT Home Automation,Data Analysis,Kaggle Competitions,1,No,3.0650715643451094,Yes
+Siddharth,7.534657960408738,"Python, ML",Credit Scoring,Embedded Systems,Linux Essentials,0,No,5.541693684031301,Yes
+Kavya,8.401655762336265,"Python, ML",Loan Prediction,Frontend,Kaggle Competitions,0,No,5.477295817283252,No
+Payal,6.758203185601366,"C++, DSA",Portfolio Website,Data Analysis,Kaggle Competitions,2,No,7.397055660193006,No
+Aditi,8.672340849687888,"Python, SQL, Tableau",Personal Blog,Data Analysis,Git/GitHub,1,Yes,10.0,Yes
+Kritika,7.0378773864427036,"C++, DSA",Sales Dashboard,Mobile Dev,NPTEL AI,0,Yes,10.0,Yes
+Arjun,7.042014382767548,"C++, DSA",IoT Home Automation,Frontend,Kaggle Competitions,0,No,10.0,Yes
+Diya,9.163947645795231,"Python, NLP",Credit Scoring,Web Dev,Linux Essentials,1,No,8.16367076954118,Yes
+Harsh,7.8342835731338045,"R, Statistics",IoT Home Automation,Backend,Git/GitHub,1,Yes,5.3684393866158295,Yes
+Ajay,6.4078916564793795,"HTML, CSS, JS",Portfolio Website,Mobile Dev,DSA Specialization,1,Yes,8.410701192487592,Yes
+Pooja,5.68384693740189,"JavaScript, React",Health Data Analysis,DevOps,DSA Specialization,3,Yes,5.153932043894171,Yes
+Aditi,8.971657234852891,"Python, SQL, Tableau",Personal Blog,Data Analysis,Git/GitHub,3,No,9.757571260953354,Yes
+Tanya,9.646109694572566,"Python, NLP",Loan Prediction,Embedded Systems,AI for Everyone,3,Yes,8.381679885541072,No
+Rahul,6.596994020808493,"C++, DSA",IoT Home Automation,Mobile Dev,NPTEL AI,1,Yes,6.025600525983029,Yes
+Prachi,7.955721355812045,"JavaScript, React",Loan Prediction,Backend,AI for Everyone,1,Yes,7.181518108745623,Yes
+Ira,9.597021625937428,"C++, DSA",Chatbot,Embedded Systems,NPTEL AI,0,Yes,7.206165454079954,Yes
+Nikhil,9.282402522999051,"Swift, iOS Dev",Health Data Analysis,AI/ML,AI for Everyone,0,Yes,6.957762160764647,Yes
+Nitin,6.027593504146565,"Python, ML",Credit Scoring,DevOps,Git/GitHub,1,No,9.635705489861811,No
+Arjun,7.79167311299935,"C++, DSA",IoT Home Automation,Frontend,Kaggle Competitions,0,No,9.160185368899684,Yes
+Aman,8.186622911320926,"Swift, iOS Dev",Health Data Analysis,AI/ML,AWS Cloud Basics,0,No,4.82834086944586,Yes
+Shreya,6.620566177306331,"R, Statistics",IoT Home Automation,Frontend,AWS Cloud Basics,1,No,6.25392658802225,Yes
+Dev,9.299849919382028,"JavaScript, React",Loan Prediction,DevOps,Linux Essentials,2,No,7.910752105336773,Yes
+Vidya,7.852159662681027,"Python, ML",Health Data Analysis,Web Dev,Git/GitHub,2,Yes,8.678538965682645,Yes
+Aarav,6.5175299282942065,"Python, ML",IoT Home Automation,Frontend,Coursera ML,3,Yes,4.993730625105205,No
+Isha,7.055196917573327,"C, Embedded",E-commerce Site,Web Dev,AWS Cloud Basics,2,No,10.0,Yes
+Deepak,9.419191432190955,"C++, DSA",Health Data Analysis,Backend,Kaggle Competitions,3,No,9.794688470742527,No
+Sneha,7.373429879843828,"Python, SQL, Tableau",IoT Home Automation,DevOps,Linux Essentials,0,Yes,9.515605206510932,Yes
+Diya,8.973643665478798,"Python, NLP",Credit Scoring,Web Dev,Linux Essentials,0,No,7.447150093630585,Yes
+Yash,7.629616832874983,"Python, ML",IoT Home Automation,Web Dev,AI for Everyone,1,No,8.405724785408903,Yes
+Sameer,8.34408043579766,"Java, OOP",IoT Home Automation,Backend,Git/GitHub,1,Yes,9.472437918859358,Yes
+Sneha,7.0678445253263495,"Python, SQL, Tableau",IoT Home Automation,DevOps,Linux Essentials,0,No,8.211629149001695,No
+Yash,7.127220718828327,"Python, ML",IoT Home Automation,Web Dev,AI for Everyone,1,Yes,6.679113078744026,No
+Ansh,8.501007626144785,"C, Embedded",Chatbot,Frontend,Linux Essentials,2,Yes,9.02091365375904,Yes
+Yash,7.206896851628767,"Python, ML",IoT Home Automation,Web Dev,AI for Everyone,2,No,6.90358775499095,Yes
+Ramesh,7.750888508206824,"Python, NLP",Credit Scoring,DevOps,Google Data Cert,1,No,10.0,No
+Ajay,5.570396313879746,"HTML, CSS, JS",Portfolio Website,Mobile Dev,DSA Specialization,1,Yes,9.296351547946546,Yes
+Karan,8.402997351635864,"R, Statistics",Sales Dashboard,Data Analysis,DSA Specialization,0,Yes,10.0,Yes
+Diya,8.519891432577065,"Python, NLP",Credit Scoring,Web Dev,Linux Essentials,0,Yes,8.849239286369608,Yes
+Rahul,7.098234203695657,"C++, DSA",IoT Home Automation,Mobile Dev,NPTEL AI,0,Yes,6.721701191628506,Yes
+Aarav,7.482907608811373,"Python, ML",IoT Home Automation,Frontend,Coursera ML,3,Yes,3.7169224554932785,Yes
+Ritu,8.122236511360207,"HTML, CSS, JS",Chatbot,Cybersecurity,Udemy Web Dev,0,Yes,10.0,Yes
+Bhavana,9.648503333899042,"C++, DSA",E-commerce Site,Embedded Systems,Git/GitHub,0,No,7.65351900550587,Yes
+Karan,9.151463279152953,"R, Statistics",Sales Dashboard,Data Analysis,DSA Specialization,1,No,9.346830621949662,Yes
+Tanya,9.146268733418482,"Python, NLP",Loan Prediction,Embedded Systems,AI for Everyone,2,No,6.966337418268162,No
+Rhea,8.492781174834866,"Python, ML",E-commerce Site,AI/ML,Udemy Web Dev,1,Yes,2.49807040791968,Yes
+Aman,8.425256856470453,"Swift, iOS Dev",Health Data Analysis,AI/ML,AWS Cloud Basics,1,Yes,5.812423601827883,Yes
+Sameer,8.331228132935504,"Java, OOP",IoT Home Automation,Backend,Git/GitHub,1,Yes,8.313203576674425,No
+Tara,8.095176115926977,"C, Embedded",Credit Scoring,Data Science,Google Data Cert,0,Yes,5.362169189349745,Yes
+Sameer,8.459667319529757,"Java, OOP",IoT Home Automation,Backend,Git/GitHub,1,No,8.677619959438521,No
+Mihir,6.556366273482758,"Python, NLP",E-commerce Site,Web Dev,AWS Cloud Basics,0,Yes,4.184600520529497,No
+Pooja,6.633546741466837,"JavaScript, React",Health Data Analysis,DevOps,DSA Specialization,1,No,5.452435592232744,No
+Kavya,8.934428881423404,"Python, ML",Loan Prediction,Frontend,Kaggle Competitions,1,No,6.8530471897887395,Yes
+Kavya,10.0,"Python, ML",Loan Prediction,Frontend,Kaggle Competitions,0,Yes,5.4893749714147875,Yes
+Ankit,6.049997883410538,"Java, OOP",Health Data Analysis,Mobile Dev,Udemy Web Dev,1,No,5.582661590387422,No
+Tara,9.091979962021915,"C, Embedded",Credit Scoring,Data Science,Google Data Cert,2,Yes,5.6134979925737944,Yes
+Neha,8.49186553383661,"Java, OOP",Library System,DevOps,DSA Specialization,2,No,6.489422059073624,Yes
+Siddharth,6.993218112774479,"Python, ML",Credit Scoring,Embedded Systems,Linux Essentials,0,Yes,4.555970854750253,Yes
+Payal,6.913875500843578,"C++, DSA",Portfolio Website,Data Analysis,Kaggle Competitions,1,No,5.889702559970583,Yes
+Sonali,6.428316525322118,"Python, NLP",Sales Dashboard,Data Science,Linux Essentials,1,No,8.710508175467764,Yes
+Sonali,6.721267015610541,"Python, NLP",Sales Dashboard,Data Science,Linux Essentials,0,Yes,9.333874648228425,Yes
+Vidya,7.749396391441794,"Python, ML",Health Data Analysis,Web Dev,Git/GitHub,1,No,8.579906616769922,Yes
+Tanvi,6.603497262504524,"Python, SQL, Tableau",Chatbot,Data Analysis,Google Data Cert,2,Yes,3.784788985844827,Yes
+Rhea,7.976939777138806,"Python, ML",E-commerce Site,AI/ML,Udemy Web Dev,0,Yes,6.173554744877995,Yes
+Ankit,7.006114834333385,"Java, OOP",Health Data Analysis,Mobile Dev,Udemy Web Dev,1,Yes,7.84054081451688,Yes
+Aditi,9.1231870841646,"Python, SQL, Tableau",Personal Blog,Data Analysis,Git/GitHub,1,Yes,8.069553813784731,Yes
+Vidya,7.149937250964782,"Python, ML",Health Data Analysis,Web Dev,Git/GitHub,2,No,8.992435041657231,No
+Karan,8.372439759874766,"R, Statistics",Sales Dashboard,Data Analysis,DSA Specialization,0,Yes,10.0,No
+Ankit,6.804881914715196,"Java, OOP",Health Data Analysis,Mobile Dev,Udemy Web Dev,1,Yes,6.2561684557755735,No
+Kritika,6.977402530331885,"C++, DSA",Sales Dashboard,Mobile Dev,NPTEL AI,2,Yes,10.0,Yes
+Ansh,8.417063920008632,"C, Embedded",Chatbot,Frontend,Linux Essentials,3,Yes,8.153586085196638,Yes
+Payal,6.8498935065291295,"C++, DSA",Portfolio Website,Data Analysis,Kaggle Competitions,2,No,4.941976323626525,No
+Meena,7.616332285536577,"JavaScript, React",Sales Dashboard,Frontend,Kaggle Competitions,1,No,5.961919366275061,Yes
+Siddharth,7.6557118278318175,"Python, ML",Credit Scoring,Embedded Systems,Linux Essentials,1,No,5.882784852025903,No
+Rahul,5.7316337511572035,"C++, DSA",IoT Home Automation,Mobile Dev,NPTEL AI,1,Yes,6.841243523394189,Yes
+Manav,5.771268669549961,"Swift, iOS Dev",IoT Home Automation,Data Analysis,Kaggle Competitions,0,Yes,5.480192346601601,Yes
+Rohit,8.060536116320257,"R, Statistics",Library System,Mobile Dev,Linux Essentials,0,No,4.107530635852437,Yes
+Pranav,8.141031659572695,"C++, DSA",Sales Dashboard,Mobile Dev,NPTEL AI,0,No,8.634953520874022,Yes
+Mihir,5.9970526683493395,"Python, NLP",E-commerce Site,Web Dev,AWS Cloud Basics,0,No,5.458137111833036,Yes
+Siddharth,6.745046714604158,"Python, ML",Credit Scoring,Embedded Systems,Linux Essentials,0,Yes,5.371829602725764,Yes
+Ravi,8.364422777695946,"Swift, iOS Dev",Portfolio Website,Frontend,Google Data Cert,0,No,3.7584124748157066,Yes
+Yash,7.054314630819679,"Python, ML",IoT Home Automation,Web Dev,AI for Everyone,1,Yes,7.107249904256713,Yes
+Nitin,6.44583502091568,"Python, ML",Credit Scoring,DevOps,Git/GitHub,0,No,7.046802300026878,Yes
+Sneha,7.3059322248717296,"Python, SQL, Tableau",IoT Home Automation,DevOps,Linux Essentials,0,No,8.27930081064302,Yes
+Pooja,6.125681701236608,"JavaScript, React",Health Data Analysis,DevOps,DSA Specialization,2,No,4.78045250283273,Yes
+Payal,7.569539520329509,"C++, DSA",Portfolio Website,Data Analysis,Kaggle Competitions,1,No,6.905747335542579,Yes
+Ritu,7.262782692190465,"HTML, CSS, JS",Chatbot,Cybersecurity,Udemy Web Dev,0,Yes,9.841328379084537,Yes
+Ravi,9.080703245260453,"Swift, iOS Dev",Portfolio Website,Frontend,Google Data Cert,1,No,5.397745433191768,Yes
+Deepak,8.443287284917881,"C++, DSA",Health Data Analysis,Backend,Kaggle Competitions,1,Yes,10.0,Yes
+Ramesh,7.8831504542035225,"Python, NLP",Credit Scoring,DevOps,Google Data Cert,0,Yes,10.0,No
+Ravi,8.679529903536592,"Swift, iOS Dev",Portfolio Website,Frontend,Google Data Cert,0,Yes,5.1227478291616055,No
+Ajay,5.95220513094781,"HTML, CSS, JS",Portfolio Website,Mobile Dev,DSA Specialization,1,No,10.0,Yes
+Tanvi,7.364705010911886,"Python, SQL, Tableau",Chatbot,Data Analysis,Google Data Cert,2,Yes,4.285501620461188,Yes
+Siddharth,7.191627483467716,"Python, ML",Credit Scoring,Embedded Systems,Linux Essentials,1,Yes,2.143029423708912,Yes
+Payal,6.8409727266638,"C++, DSA",Portfolio Website,Data Analysis,Kaggle Competitions,0,No,5.811310693180975,Yes
+Siddharth,7.192711874362522,"Python, ML",Credit Scoring,Embedded Systems,Linux Essentials,0,No,5.2086586276056295,Yes
+Ramesh,7.799958157743608,"Python, NLP",Credit Scoring,DevOps,Google Data Cert,0,No,7.639526908087653,No
+Ajay,5.9237692808668365,"HTML, CSS, JS",Portfolio Website,Mobile Dev,DSA Specialization,1,No,8.616658180011266,Yes
+Nitin,6.004144400150639,"Python, ML",Credit Scoring,DevOps,Git/GitHub,0,Yes,10.0,No
+Pranav,8.747861602446708,"C++, DSA",Sales Dashboard,Mobile Dev,NPTEL AI,1,No,10.0,Yes
+Pooja,5.674842240883574,"JavaScript, React",Health Data Analysis,DevOps,DSA Specialization,2,Yes,4.65776638910628,Yes
+Mihir,5.799170177454368,"Python, NLP",E-commerce Site,Web Dev,AWS Cloud Basics,0,No,5.474344905345042,Yes
+Pranav,8.683723140446398,"C++, DSA",Sales Dashboard,Mobile Dev,NPTEL AI,1,Yes,10.0,Yes
+Tanya,9.30067171979912,"Python, NLP",Loan Prediction,Embedded Systems,AI for Everyone,3,Yes,6.091156229451672,Yes
+Deepak,8.991695196988037,"C++, DSA",Health Data Analysis,Backend,Kaggle Competitions,2,Yes,8.571195807480827,Yes
+Shreya,6.849480436310297,"R, Statistics",IoT Home Automation,Frontend,AWS Cloud Basics,1,No,7.837843555400828,Yes
+Kritika,6.269881542324695,"C++, DSA",Sales Dashboard,Mobile Dev,NPTEL AI,0,Yes,10.0,Yes
+Nisha,6.368359918097037,"HTML, CSS, JS",Loan Prediction,Embedded Systems,Google Data Cert,2,No,9.817517313965299,No
+Gaurav,8.738154514061769,"C, Embedded",Credit Scoring,Frontend,Coursera ML,1,No,6.576738603767408,Yes
+Pooja,5.9184508025878415,"JavaScript, React",Health Data Analysis,DevOps,DSA Specialization,1,No,5.394533541038128,Yes
+Yash,6.16221957048762,"Python, ML",IoT Home Automation,Web Dev,AI for Everyone,1,Yes,8.661950671890093,Yes
+Bhavana,9.46339538468441,"C++, DSA",E-commerce Site,Embedded Systems,Git/GitHub,1,No,7.106487693003094,Yes
+Dev,8.816704381278946,"JavaScript, React",Loan Prediction,DevOps,Linux Essentials,1,Yes,5.928904275222445,Yes
+Rahul,7.01839830244593,"C++, DSA",IoT Home Automation,Mobile Dev,NPTEL AI,2,Yes,7.012467785106963,No
+Sameer,8.272230855376032,"Java, OOP",IoT Home Automation,Backend,Git/GitHub,1,No,6.501734127069657,Yes
+Ansh,8.228677715570658,"C, Embedded",Chatbot,Frontend,Linux Essentials,1,No,9.325513491163665,Yes
+Kritika,6.49130432872778,"C++, DSA",Sales Dashboard,Mobile Dev,NPTEL AI,1,Yes,9.822422376545545,Yes
+Tara,8.553460286845455,"C, Embedded",Credit Scoring,Data Science,Google Data Cert,1,No,7.4574035611856555,No
+Neha,9.61420147562799,"Java, OOP",Library System,DevOps,DSA Specialization,2,No,6.055175122532538,Yes
+Nisha,6.133869811535831,"HTML, CSS, JS",Loan Prediction,Embedded Systems,Google Data Cert,2,Yes,9.544789054604035,Yes
+Harsh,7.094559210027218,"R, Statistics",IoT Home Automation,Backend,Git/GitHub,2,Yes,6.933113924936478,Yes
+Kritika,6.387168056308016,"C++, DSA",Sales Dashboard,Mobile Dev,NPTEL AI,1,No,8.532868102811484,Yes
+Kavya,8.70834903394754,"Python, ML",Loan Prediction,Frontend,Kaggle Competitions,0,No,7.76220329977365,No
+Ansh,8.306557787188856,"C, Embedded",Chatbot,Frontend,Linux Essentials,3,Yes,8.601441630047402,Yes
+Ankit,6.81972102423046,"Java, OOP",Health Data Analysis,Mobile Dev,Udemy Web Dev,1,Yes,5.852279320872174,No
+Rajan,9.599414721042294,"Python, ML",Loan Prediction,Backend,Coursera ML,1,No,8.308866747512742,Yes
+Neha,8.496923997763757,"Java, OOP",Library System,DevOps,DSA Specialization,0,No,6.521084585657657,Yes
+Diya,8.874483931354362,"Python, NLP",Credit Scoring,Web Dev,Linux Essentials,1,No,7.541086463077788,Yes
+Aman,8.587054118376354,"Swift, iOS Dev",Health Data Analysis,AI/ML,AWS Cloud Basics,2,Yes,3.973473918916492,Yes
+Lavanya,7.810183794932466,"Python, NLP",Portfolio Website,Mobile Dev,Udemy Web Dev,2,No,3.240106093605565,Yes
+Meena,7.532550364027745,"JavaScript, React",Sales Dashboard,Frontend,Kaggle Competitions,0,No,5.422229104483803,Yes
+Prachi,8.114285147923901,"JavaScript, React",Loan Prediction,Backend,AI for Everyone,0,No,7.951796072604043,Yes
+Dev,8.651791795590263,"JavaScript, React",Loan Prediction,DevOps,Linux Essentials,3,Yes,5.768452779328005,No
+Divya,8.88844462609848,"JavaScript, React",Sales Dashboard,AI/ML,Linux Essentials,1,No,5.57456864824972,Yes
+Aditi,8.310086712036899,"Python, SQL, Tableau",Personal Blog,Data Analysis,Git/GitHub,3,No,9.37783532733702,Yes
+Payal,6.814926225657296,"C++, DSA",Portfolio Website,Data Analysis,Kaggle Competitions,1,Yes,7.806290322530952,No
+Ira,9.947200397602133,"C++, DSA",Chatbot,Embedded Systems,NPTEL AI,0,No,8.681779018599105,Yes
+Vikram,6.214829016468206,"Java, OOP",Health Data Analysis,Cybersecurity,Linux Essentials,0,Yes,9.876959284813845,Yes
+Nikhil,8.74411235880484,"Swift, iOS Dev",Health Data Analysis,AI/ML,AI for Everyone,1,No,4.263156626294387,Yes
+Bhavana,9.722569104194672,"C++, DSA",E-commerce Site,Embedded Systems,Git/GitHub,0,Yes,7.728579685798828,Yes
+Sameer,8.480848168763512,"Java, OOP",IoT Home Automation,Backend,Git/GitHub,1,No,9.304182106829723,Yes
+Tanya,9.606887193399109,"Python, NLP",Loan Prediction,Embedded Systems,AI for Everyone,3,Yes,7.670773549842117,Yes
+Harsh,7.655803385808796,"R, Statistics",IoT Home Automation,Backend,Git/GitHub,1,Yes,4.896658963251986,No
+Sameer,7.486291825019394,"Java, OOP",IoT Home Automation,Backend,Git/GitHub,1,Yes,8.400321938439909,Yes
+Rahul,6.463289736955876,"C++, DSA",IoT Home Automation,Mobile Dev,NPTEL AI,2,Yes,5.458389333311459,Yes
+Bhavana,9.705496381226586,"C++, DSA",E-commerce Site,Embedded Systems,Git/GitHub,1,Yes,9.68509341340143,Yes
+Ramesh,6.913159061437408,"Python, NLP",Credit Scoring,DevOps,Google Data Cert,0,No,8.85743241272597,No
+Vikram,6.1550017062550255,"Java, OOP",Health Data Analysis,Cybersecurity,Linux Essentials,0,Yes,9.258260613940575,Yes
+Bhavana,9.379911407307137,"C++, DSA",E-commerce Site,Embedded Systems,Git/GitHub,1,Yes,7.682371004103179,Yes
